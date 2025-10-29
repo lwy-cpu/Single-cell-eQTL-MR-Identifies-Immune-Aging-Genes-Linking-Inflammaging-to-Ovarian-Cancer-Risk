@@ -1,0 +1,1 @@
+Specifically, the exposure data were obtained from the OneK1K resource, and the outcome summary statistics were derived from the IEU OpenGWAS dataset (ID: ieu-b-4963), as clearly stated in the Methods section. The analysis codes have been deposited in a GitHub repository
